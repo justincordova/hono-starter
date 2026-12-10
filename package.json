@@ -33,10 +33,10 @@
     ]
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.7",
-    "@hono/zod-openapi": "^1.6.3",
-    "@scalar/hono-api-reference": "^0.12.19",
-    "hono": "^4.13.18",
+    "@hono/node-server": "^2.1.11",
+    "@hono/zod-openapi": "^1.6.4",
+    "@scalar/hono-api-reference": "^0.12.30",
+    "hono": "^4.13.23",
     "hono-pino": "^0.10.3",
     "hono-rate-limiter": "^0.5.4",
     "pino": "^10.4.0",
